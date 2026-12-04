@@ -121,6 +121,8 @@ npm install
 | `npm run dev` | Start Vite dev server with HMR and launch Electron |
 | `npm run build` | Build production renderer (`dist/`) and main process (`dist-electron/`) |
 | `npm start` | Build and launch the production Electron app |
+| `npm run dist:win` | Package Windows installer (`VenvVault-Setup-*.exe`) and portable `.exe` into `release/` |
+| `npm run dist` | Package distributable for the current OS into `release/` |
 | `npm run typecheck` | Run TypeScript typechecking for both renderer and main/shared code |
 | `npm test` | Run the Vitest unit and integration test suite |
 | `npm run test:watch` | Run Vitest in watch mode |
